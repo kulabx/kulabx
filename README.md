@@ -35,9 +35,9 @@ Welcome to **kulabx** — my lab for building intelligent agents, scalable web a
 
 ### 🔹 Connect
 - 🌍 Portfolio: [coming soon]  
-- 💼 LinkedIn: [your LinkedIn link]  
-- 🐦 Twitter/X: [your handle]  
-- 📧 Email: [your email]  
+- 💼 LinkedIn: [Kifayat Ullah](https://www.linkedin.com/in/kifayat-ullah-95281428b)  
+- 🐦 Twitter/X: [@KIFAYAT499](https://x.com/KIFAYAT499) 
+- 📧 Email: kifayatullah36@gmail.com  
 
 ---
 
